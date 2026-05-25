@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beranda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    
+    <link rel="icon" type="image/png" href="img/shuriken.png"/>
+    
+    <style>
+    /* Styling khusus untuk bottom nav */
+    .bottom-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1030; /* di atas konten */
+      border-top: 1px solid rgba(0,0,0,.08);
+      background: #ffffff;
+      /* shadow halus */
+      box-shadow: 0 -6px 18px rgba(0,0,0,0.06);
+      padding: .35rem .5rem;
+    }
+
+    .bottom-nav .nav-link {
+      padding: .35rem .25rem;
+      font-size: .85rem;
+      color: #444;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:.15rem;
+    }
+
+    .bottom-nav .nav-link .bi {
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    .bottom-nav .nav-link.active,
+    .bottom-nav .nav-link:focus,
+    .bottom-nav .nav-link:hover {
+      color: #0d6efd; /* warna aktif bootstrap */
+    }
+
+    /* Buat area konten agar tidak tertutup nav */
+    main.content {
+      padding-bottom: 76px; /* sesuaikan dengan tinggi bottom-nav */
+    }
+
+    /* Logo kecil kiri (brand) */
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 7px;
+      background: linear-gradient(180deg,#0d6efd11,#0d6efd06);
+      margin-right:.5rem;
+    }
+
+    /* Teks label lebih kecil untuk layar sempit */
+    @media (max-width: 420px) {
+      .bottom-nav .nav-link { font-size: .75rem; }
+      .bottom-nav .nav-link .bi { font-size: 1.05rem; }
+    }
+  </style>
+  </head>
+  <body>
+
+    <!-- navbar utama pembuka -->
+  <nav class="navbar navbar-expand-lg bg-light navbar-light shadow p3">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="img/shuriken.png" class="Responsive image" width="15%" height="10%">| <b><strong ><span class="mb-4">Komiku</span></strong></b></a>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#"></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><img src="" alt=""></a>
+        </li>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Perpusatakan Bimansyah</a>
+        </li>
+      </ul>
+      <div class="d-flex">
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Cari Buku" aria-label="Search"/>
+        <button class="btn btn-secondary" type="submit" style="padding-bottom: 2%;">Cari</button>
+      </form>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- navbar utama penutup -->
+
+    <!-- navbar sub pembuka -->
+  <nav class="navbar navbar-expand-lg bg-light navbar-light shadow p3 mt-1 ">
+  <div class="container-fluid ">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#"><button type="button" class="btn btn-secondary">Beranda</button></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="pinjam.html"><button type="button" class="btn btn-secondary">Terbaru</button></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html"><button type="button" class="btn btn-secondary">Populer</button></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="daftar_komik.html"><button type="button" class="btn btn-secondary">Daftar Buku</button></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="pinjam.html"><button type="button" class="btn btn-secondary">Pendidikan</button></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="pinjam.html"><button type="button" class="btn btn-secondary">Komik</button></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- navbar penutup -->
+
+<!-- akun -->
+ <div style="color: rgb(73, 73, 73); background-color: rgb(250, 250, 250); width: 50%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;" class="p-3">
+ <div >
+  <div class="dropdown">
+  <a class="btn dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <i class="bi bi-three-dots-vertical fs-4"></i>
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Edit Akun</a></li>
+    <li><a class="dropdown-item" href="#">Lihat Daftar teman</a></li>
+    <li><a class="dropdown-item" href="#" style="color: red;">Log out</a></li>
+  </ul>
+</div>
+</div>
+   <div class="text-center">
+    <a href=""><img src="img/izu.jpg" width="30%" style="border: solid 1px rgb(173, 172, 172); border-radius: 90%;" class="shadow-sm"></a>
+    <h3 class="p-1 mt-1"><b>Halo, Bimansyah</b></h3>
+    <div style="color: rgb(73, 73, 73); background-color: rgb(209, 208, 208); width: 50%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;" class="p-2 shadow-sm" >
+      <h6>orang bodoh akan mengeluh apabila kantong sakunya bolong,
+        namun orang pintar akan menggunakannya untuk mengaruk biji
+      </h6>
+    </div>
+
+   </div>
+</div>
+
+<!-- akun tutup -->
+
+<!-- komiku deskripsu -->
+<div style="color: rgb(73, 73, 73); background-color: rgb(250, 250, 250); width: 75%; height: 10%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;" class="p-3">
+  <h2 ><b style="text-decoration: underline;"> Komiku <hr></b></h2>
+  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fuga error amet, ipsam ipsa numquam obcaecati eos quis non perspiciatis quibusdam sunt laudantium, laboriosam ducimus excepturi dolore! Repellendus autem minus eligendi?</p>  
+</div>
+<!-- komiku deskripsu T -->
+
+
+<!-- container konten pringkat -->
+ <!-- container konten peringkat -->
+<div class="container-fluid p-2" style="color: rgb(73, 73, 73); background-color: rgb(250, 250, 250); width: 75%; height: 50%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;">
+
+  <div class="p-4">
+  <!-- komiku judul -->
+   <div>
+    <h2 >Peringkat Buku</h2>
+</div>
+<hr>
+  <!-- komiku judul tutup-->
+
+  
+  <!-- gambar peringkat isi -->
+   <div class="row row-cols-1 row-cols-md-3 g-4 ">
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/Oshinokovolt.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Oshinoko #1</h5>
+        <p class="card-text">seorang dokter bernama Gorou Amemiya yang tewas dan bereinkarnasi menjadi anak kembar idola favoritnya, Ai Hoshino</p>
+        <div class="card-body">
+    <a href="pinjam.html"><button type="button" class="btn btn-outline-primary m-1">Pinjam Buku</button></a>
+         <button type="button" class="btn btn-outline-primary m-1" data-bs-toggle="modal" data-bs-target="#contohModal9">
+  Detail Buku
+</button>
+<!-- modal buka Oshinoko -->
+ <div class="modal fade" id="contohModal9" tabindex="-1" aria-labelledby="contohModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="contohModalLabel">Oshinoko</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="d-flex align-items-start">
+          <img src="img/oshinokoawalpage.webp" class="me-3" alt="Gambar" style="width: 55%; height: auto;">
+          <div>
+            <table class="table table-bordered">
+              <tr>
+                <th class="bg-light">Judul Buku</th>
+                <td>Oshinoko</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Jenis Buku</td>
+                <td>Manga</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Konsep Cerita</th>
+                <td>Horor</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Pengarang</th>
+                <td>Tatsuki Fujimoto</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Status</th>
+                <td>Ongoing</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Umur Pembaca</th>
+                <td>17 Tahun (minimal)</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Skor / Rating</th>
+                <td>10 / 10 </td>
+              </tr>
+              <tr>
+                <th class="bg-light">Release</th>
+                <td>3 Desember 2018</td>
+              </tr>
+           </table>
+
+           <div class="card border-light mb-3" style="max-width: 18rem;">
+  <div class="card-header"><h5>Genre</h5></div>
+  <div class="card-body">
+    <a href="#" class="btn btn-secondary m-1">Comedy</a>
+    <a href="#" class="btn btn-secondary m-1">Drama</a>
+    <a href="#" class="btn btn-secondary m-1">Shounen</a>
+  </div>
+</div>
+
+          </div>
+        </div>
+      </div>
+      
+      <!-- sinop -->
+<div class="card text-center">
+  <div class="card-header">
+    <ul class="nav nav-tabs card-header-tabs" id="myTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active text-secondary" id="active-tab" data-bs-toggle="tab" data-bs-target="#active" type="button" role="tab" aria-controls="active" aria-selected="true">Sinopsis</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link text-secondary" id="link-tab" data-bs-toggle="tab" data-bs-target="#link" type="button" role="tab" aria-controls="link" aria-selected="false">Background Cerita</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <!-- tampil abu-abu tapi tetap bisa diklik -->
+        <button class="nav-link text-secondary" id="disabled-tab" data-bs-toggle="tab" data-bs-target="#disabled" type="button" role="tab" aria-controls="disabled" aria-selected="false">
+          Ringkasan
+        </button>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card-body tab-content" id="myTabContent">
+    <div class="tab-pane fade show active" id="active" role="tabpanel" aria-labelledby="active-tab">
+      <h5 class="card-title text-start">Sinopsis Lengkap</h5>
+      <p class="card-text text-start">
+Chainsaw Man mengisahkan Denji, seorang pemuda yang hidupnya penuh dengan hutang warisan ayahnya dan berjuang untuk bertahan hidup dengan bekerja sebagai pemburu iblis bersama anjing setan peliharaannya yang juga menjadi gergaji mesin. Suatu hari, setelah dikhianati dan dibunuh, Denji berhasil dihidupkan kembali dengan menyatu bersama anjing setan tersebut sehingga ia menjadi manusia setengah iblis dengan kemampuan unik. Dengan kekuatan barunya, Denji direkrut oleh organisasi pemburu iblis pemerintah yang memiliki tujuan untuk memberantas ancaman iblis lain di masyarakat. Sambil menghadapi berbagai musuh mematikan, Denji juga berusaha memahami kehidupan dan keinginannya untuk memiliki kebahagiaan sederhana di tengah dunia yang kejam dan penuh bahaya ini.</p>
+    </div>
+
+    <div class="tab-pane fade" id="link" role="tabpanel" aria-labelledby="link-tab">
+      <h5 class="card-title  text-start">Background Cerita</h5>
+      <p class="card-text text-start">Seorang pemuda yang bertransformasi menjadi manusia setengah iblis dengan kekuatan luar biasa melawan musuh berbahaya. Kisah perjuangan dan petualangan Denji dalam dunia penuh ancaman iblis yang mengancam kehidupan manusia. Manusia Gergaji Mesin mengeksplorasi tema cinta, pengorbanan, dan pencarian identitas di tengah kekacauan. Dengan gaya urban yang gelap dan penuh aksi, Chainsaw Man menawarkan cerita unik dalam genre supernatural. Denji dan sekutunya harus menghadapi tantangan besar demi menyelamatkan dunia dari kehancuran oleh iblis berbahaya.</p>
+    </div>
+
+    <div class="tab-pane fade" id="disabled" role="tabpanel" aria-labelledby="disabled-tab">
+      <h5 class="card-title  text-start">Ringkasan</h5>
+      <p class="card-text text-start">Chainsaw Man adalah karya Tatsuki Fujimoto yang pertama kali diterbitkan pada tahun 2018 dalam majalah Weekly Shonen Jump. Komik ini dikenal karena pendekatan uniknya yang menggabungkan elemen horor, aksi, dan drama dengan gaya menggambar yang ekspresif dan narasi yang tak terduga. Fujimoto mengambil inspirasi dari pengalaman pribadinya serta tren genre supernatural untuk menciptakan dunia yang keras namun penuh dengan karakter yang kompleks dan cerita yang mendalam, membantu Chainsaw Man meraih popularitas besar di kalangan pembaca muda.</p>
+    </div>
+  </div>
+</div>
+      <!-- sinop t -->
+
+      <!-- carousel -->
+       <div class="card">
+  <img src="img/oshinonokocoverlebar.webp" class="card-img Responsive" alt="...">
+  <div class="card-img-overlay">
+  </div>
+</div>
+
+      <!-- carousel tutup -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+
+        
+      </div>
+    </div>
+  </div>
+  <!-- chainsaw pringkat -->
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/cardsaw.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Chainsaw Man 2#</h5>
+        <p class="card-text">kisah tentang Denji, pemuda miskin yang bekerja sebagai pemburu iblis bersama iblis gergaji mesin bernama Pochita</p>
+          <div class="card-body">
+    <button type="button" class="btn btn-outline-primary m-1">Pinjam Buku</button>
+         <button type="button" class="btn btn-outline-primary m-1" data-bs-toggle="modal" data-bs-target="#contohModal">
+  Detail Buku
+</button>
+<!-- modal buka chanisaw -->
+ <div class="modal fade" id="contohModal" tabindex="-1" aria-labelledby="contohModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="contohModalLabel">Chainsaw man</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="d-flex align-items-start">
+          <img src="img/cardsaw.jpg" class="me-3" alt="Gambar" style="width: 55%; height: auto;">
+          <div>
+            <table class="table table-bordered">
+              <tr>
+                <th class="bg-light">Judul Buku</th>
+                <td>Chainsaw Man</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Jenis Buku</td>
+                <td>Manga</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Konsep Cerita</th>
+                <td>Horor</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Pengarang</th>
+                <td>Tatsuki Fujimoto</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Status</th>
+                <td>Ongoing</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Umur Pembaca</th>
+                <td>17 Tahun (minimal)</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Skor / Rating</th>
+                <td>9.1 / 10 </td>
+              </tr>
+              <tr>
+                <th class="bg-light">Release</th>
+                <td>3 Desember 2018</td>
+              </tr>
+           </table>
+
+           <div class="card border-light mb-3" style="max-width: 18rem;">
+  <div class="card-header"><h5>Genre</h5></div>
+  <div class="card-body">
+    <a href="#" class="btn btn-secondary m-1">Action</a>
+    <a href="#" class="btn btn-secondary m-1">Comedy</a>
+    <a href="#" class="btn btn-secondary m-1">Drama</a>
+    <a href="#" class="btn btn-secondary m-1">Horror</a>
+    <a href="#" class="btn btn-secondary m-1">Shounen</a>
+    <a href="#" class="btn btn-secondary m-1">Supernatural</a>
+  </div>
+</div>
+
+          </div>
+        </div>
+      </div>
+      
+      <!-- sinop -->
+<div class="card text-center">
+  <div class="card-header">
+    <ul class="nav nav-tabs card-header-tabs" id="myTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active text-secondary" id="active-tab" data-bs-toggle="tab" data-bs-target="#active" type="button" role="tab" aria-controls="active" aria-selected="true">Sinopsis</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link text-secondary" id="link-tab" data-bs-toggle="tab" data-bs-target="#link" type="button" role="tab" aria-controls="link" aria-selected="false">Background Cerita</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <!-- tampil abu-abu tapi tetap bisa diklik -->
+        <button class="nav-link text-secondary" id="disabled-tab" data-bs-toggle="tab" data-bs-target="#disabled" type="button" role="tab" aria-controls="disabled" aria-selected="false">
+          Ringkasan
+        </button>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card-body tab-content" id="myTabContent">
+    <div class="tab-pane fade show active" id="active" role="tabpanel" aria-labelledby="active-tab">
+      <h5 class="card-title text-start">Sinopsis Lengkap</h5>
+      <p class="card-text text-start">
+Chainsaw Man mengisahkan Denji, seorang pemuda yang hidupnya penuh dengan hutang warisan ayahnya dan berjuang untuk bertahan hidup dengan bekerja sebagai pemburu iblis bersama anjing setan peliharaannya yang juga menjadi gergaji mesin. Suatu hari, setelah dikhianati dan dibunuh, Denji berhasil dihidupkan kembali dengan menyatu bersama anjing setan tersebut sehingga ia menjadi manusia setengah iblis dengan kemampuan unik. Dengan kekuatan barunya, Denji direkrut oleh organisasi pemburu iblis pemerintah yang memiliki tujuan untuk memberantas ancaman iblis lain di masyarakat. Sambil menghadapi berbagai musuh mematikan, Denji juga berusaha memahami kehidupan dan keinginannya untuk memiliki kebahagiaan sederhana di tengah dunia yang kejam dan penuh bahaya ini.</p>
+    </div>
+
+    <div class="tab-pane fade" id="link" role="tabpanel" aria-labelledby="link-tab">
+      <h5 class="card-title  text-start">Background Cerita</h5>
+      <p class="card-text text-start">Seorang pemuda yang bertransformasi menjadi manusia setengah iblis dengan kekuatan luar biasa melawan musuh berbahaya. Kisah perjuangan dan petualangan Denji dalam dunia penuh ancaman iblis yang mengancam kehidupan manusia. Manusia Gergaji Mesin mengeksplorasi tema cinta, pengorbanan, dan pencarian identitas di tengah kekacauan. Dengan gaya urban yang gelap dan penuh aksi, Chainsaw Man menawarkan cerita unik dalam genre supernatural. Denji dan sekutunya harus menghadapi tantangan besar demi menyelamatkan dunia dari kehancuran oleh iblis berbahaya.</p>
+    </div>
+
+    <div class="tab-pane fade" id="disabled" role="tabpanel" aria-labelledby="disabled-tab">
+      <h5 class="card-title  text-start">Ringkasan</h5>
+      <p class="card-text text-start">Chainsaw Man adalah karya Tatsuki Fujimoto yang pertama kali diterbitkan pada tahun 2018 dalam majalah Weekly Shonen Jump. Komik ini dikenal karena pendekatan uniknya yang menggabungkan elemen horor, aksi, dan drama dengan gaya menggambar yang ekspresif dan narasi yang tak terduga. Fujimoto mengambil inspirasi dari pengalaman pribadinya serta tren genre supernatural untuk menciptakan dunia yang keras namun penuh dengan karakter yang kompleks dan cerita yang mendalam, membantu Chainsaw Man meraih popularitas besar di kalangan pembaca muda.</p>
+    </div>
+  </div>
+</div>
+      <!-- sinop t -->
+
+      <!-- carousel -->
+       <div class="card">
+  <img src="img/webpchainsawman.jpg" class="card-img Responsive" alt="...">
+  <div class="card-img-overlay">
+  </div>
+</div>
+
+      <!-- carousel tutup -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+
+
+      </div>
+    </div>
+  </div>
+  <!-- chainsawman tutup -->
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/DANDADANTUMBB.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Dandadan #3</h5>
+        <p class="card-text"> menceritakan kisah Momo Ayase, siswi yang percaya hantu, dan Ken Takakura ("Okarun"), temannya yang percaya alien.</p>
+        <div class="card-body">
+    <button type="button" class="btn btn-outline-primary m-1">Pinjam Buku</button>
+         <button type="button" class="btn btn-outline-primary m-1" data-bs-toggle="modal" data-bs-target="#contohModal1">
+  Detail Buku
+</button>
+<!-- modal buka chanisaw -->
+ <div class="modal fade" id="contohModal1" tabindex="-1" aria-labelledby="contohModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="contohModalLabel">Dandadan</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="d-flex align-items-start">
+          <img src="img/DANDADANTUMBB.webp" class="me-3" alt="Gambar" style="width: 55%; height: auto;">
+          <div>
+            <table class="table table-bordered">
+              <tr>
+                <th class="bg-light">Judul Buku</th>
+                <td>Dandadan</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Jenis Buku</td>
+                <td>Manga</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Konsep Cerita</th>
+                <td>Horor</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Pengarang</th>
+                <td>Tatsuki Fujimoto</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Status</th>
+                <td>Ongoing</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Umur Pembaca</th>
+                <td>17 Tahun (minimal)</td>
+              </tr>
+              <tr>
+                <th class="bg-light">Skor / Rating</th>
+                <td>9.1 / 10 </td>
+              </tr>
+              <tr>
+                <th class="bg-light">Release</th>
+                <td>3 Desember 2018</td>
+              </tr>
+           </table>
+
+           <div class="card border-light mb-3" style="max-width: 18rem;">
+  <div class="card-header"><h5>Genre</h5></div>
+  <div class="card-body">
+    <a href="#" class="btn btn-secondary m-1">Action</a>
+    <a href="#" class="btn btn-secondary m-1">Comedy</a>
+    <a href="#" class="btn btn-secondary m-1">Drama</a>
+    <a href="#" class="btn btn-secondary m-1">Horror</a>
+    <a href="#" class="btn btn-secondary m-1">Shounen</a>
+    <a href="#" class="btn btn-secondary m-1">Supernatural</a>
+  </div>
+</div>
+
+          </div>
+        </div>
+      </div>
+      
+      <!-- sinop -->
+<div class="card text-center">
+  <div class="card-header">
+    <ul class="nav nav-tabs card-header-tabs" id="myTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active text-secondary" id="active-tab" data-bs-toggle="tab" data-bs-target="#active" type="button" role="tab" aria-controls="active" aria-selected="true">Sinopsis</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link text-secondary" id="link-tab" data-bs-toggle="tab" data-bs-target="#link" type="button" role="tab" aria-controls="link" aria-selected="false">Background Cerita</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <!-- tampil abu-abu tapi tetap bisa diklik -->
+        <button class="nav-link text-secondary" id="disabled-tab" data-bs-toggle="tab" data-bs-target="#disabled" type="button" role="tab" aria-controls="disabled" aria-selected="false">
+          Ringkasan
+        </button>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card-body tab-content" id="myTabContent">
+    <div class="tab-pane fade show active" id="active" role="tabpanel" aria-labelledby="active-tab">
+      <h5 class="card-title text-start">Sinopsis Lengkap</h5>
+      <p class="card-text text-start">
+Chainsaw Man mengisahkan Denji, seorang pemuda yang hidupnya penuh dengan hutang warisan ayahnya dan berjuang untuk bertahan hidup dengan bekerja sebagai pemburu iblis bersama anjing setan peliharaannya yang juga menjadi gergaji mesin. Suatu hari, setelah dikhianati dan dibunuh, Denji berhasil dihidupkan kembali dengan menyatu bersama anjing setan tersebut sehingga ia menjadi manusia setengah iblis dengan kemampuan unik. Dengan kekuatan barunya, Denji direkrut oleh organisasi pemburu iblis pemerintah yang memiliki tujuan untuk memberantas ancaman iblis lain di masyarakat. Sambil menghadapi berbagai musuh mematikan, Denji juga berusaha memahami kehidupan dan keinginannya untuk memiliki kebahagiaan sederhana di tengah dunia yang kejam dan penuh bahaya ini.</p>
+    </div>
+
+    <div class="tab-pane fade" id="link" role="tabpanel" aria-labelledby="link-tab">
+      <h5 class="card-title  text-start">Background Cerita</h5>
+      <p class="card-text text-start">Seorang pemuda yang bertransformasi menjadi manusia setengah iblis dengan kekuatan luar biasa melawan musuh berbahaya. Kisah perjuangan dan petualangan Denji dalam dunia penuh ancaman iblis yang mengancam kehidupan manusia. Manusia Gergaji Mesin mengeksplorasi tema cinta, pengorbanan, dan pencarian identitas di tengah kekacauan. Dengan gaya urban yang gelap dan penuh aksi, Chainsaw Man menawarkan cerita unik dalam genre supernatural. Denji dan sekutunya harus menghadapi tantangan besar demi menyelamatkan dunia dari kehancuran oleh iblis berbahaya.</p>
+    </div>
+
+    <div class="tab-pane fade" id="disabled" role="tabpanel" aria-labelledby="disabled-tab">
+      <h5 class="card-title  text-start">Ringkasan</h5>
+      <p class="card-text text-start">Chainsaw Man adalah karya Tatsuki Fujimoto yang pertama kali diterbitkan pada tahun 2018 dalam majalah Weekly Shonen Jump. Komik ini dikenal karena pendekatan uniknya yang menggabungkan elemen horor, aksi, dan drama dengan gaya menggambar yang ekspresif dan narasi yang tak terduga. Fujimoto mengambil inspirasi dari pengalaman pribadinya serta tren genre supernatural untuk menciptakan dunia yang keras namun penuh dengan karakter yang kompleks dan cerita yang mendalam, membantu Chainsaw Man meraih popularitas besar di kalangan pembaca muda.</p>
+    </div>
+  </div>
+</div>
+      <!-- sinop t -->
+
+      <!-- carousel -->
+       <div class="card">
+  <img src="img/okaran.webp" class="card-img Responsive" alt="...">
+  <div class="card-img-overlay">
+  </div>
+</div>
+
+      <!-- carousel tutup -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <!-- gambar peringkat isi tutup -->
+</div>
+<!-- container konten pringkat tutup -->
+</div>
+<!-- konten #2 -->
+ <div style="color: rgb(73, 73, 73); background-color: rgb(250, 250, 250); width: 75%; height: 50%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;">
+  <div class="p-4">
+<div>
+  <h2>Manga Rekomendasi</h2>
+</div>
+<hr>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/fgofinal.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Fate/ Grand Order</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/spyxfamilytumb2.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Spy x Family</h5>
+        <p class="card-text">This is a short card.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/takopivolt.jpg"class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Takopi</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/bokunotumb2.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Boku no Hero</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/yosuganosoratumb1.jpg" height="78%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Yousuga no sora</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+</div>
+<div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/One_Punch_Man.webp" height="78%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">One punch man</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+<!-- konten #2 tutup-->
+
+<!-- konten #3-->
+ <div style="color: rgb(73, 73, 73); background-color: rgb(250, 250, 250); width: 75%; height: 50%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;">
+<div class="p-4">
+  <div>
+    <h2>Manhwa Rekomendasi</h2>
+    <hr>
+  </div>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/unnamed.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">The True Heiness</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/canyouhearme.jpeg" class="card-img-top" alt="..." height="78%">
+      <div class="card-body">
+        <h5 class="card-title">Can You Hear Me</h5>
+        <p class="card-text">This is a short card.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/grandmastermanhua.jpg" height="78%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Grandmaster of Demonic Cultivation: Mo Dao Zu Shi</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/Linkclick.jpg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Link Click</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/thesub.jpg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Hidden Love: Can't Be Concealed</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+</div>
+<div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/SSS.jpeg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SSS Class Suicide Hunter</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+</div>
+ </div>
+<!-- konten #3 tutup-->
+
+<!-- konten #4 -->
+ <div class="container-fluid p-2" style="color: rgb(73, 73, 73); background-color: rgb(250, 250, 250); width: 75%; height: 50%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;">
+    <div class="p-4">
+    <div>
+      <h2>Manhua Rekomendasi</h2>
+    </div>
+<hr>
+
+     <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/ladybaby.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Lady Baby</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/Lord baby runs.jpg" class="card-img-top" alt="..." height="79%">
+      <div class="card-body">
+        <h5 class="card-title">Lord baby Runs</h5>
+        <p class="card-text">This is a short card.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/king kid.jpg " height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">king Kid</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/Penjara Ceo.jpg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Ceo Preson</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/thehostess.jpg" height="80%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Hidden Love: Can't Be Concealed</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+</div>
+<div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/loli CEO.jpeg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">CEO Kid Cute</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+  </div>
+ </div>
+<!-- konten #4 tutup-->
+
+<!-- konten #5 -->
+ <div class="container-fluid p-2" style="color: rgb(73, 73, 73); background-color: rgb(250, 250, 250); width: 75%; height: 50%; margin: auto; margin-top: 2%; border: 1px solid rgb(212, 210, 210); border-radius:10px;">
+    <div class="p-4">
+    <div>
+      <h2>Pelajaran Rekomendasi</h2>
+    </div>
+<hr>
+
+     <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/fisika_dasar.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Lady Baby</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/jepangbahasa.jpg" class="card-img-top" alt="..." height="79%">
+      <div class="card-body">
+        <h5 class="card-title">Lord baby Runs</h5>
+        <p class="card-text">This is a short card.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/englishbuku.jpg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">king Kid</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/jilid_fisaika.jpg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Ceo Preson</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/panca sila.jpeg" height="80%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Hidden Love: Can't Be Concealed</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+</div>
+<div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="img/coding.jpg" height="79%" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">CEO Kid Cute</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+  </div>
+ </div>
+<!-- konten #5 tutup-->
+
+<!-- Bottom Navigation-->
+  <nav class="bottom-nav">
+    <div class="container-fluid">
+      <div class="d-flex justify-content-between align-items-center">
+
+        <!-- Nav items -->
+        <div class="d-flex flex-grow-1 justify-content-around">
+          <a href="chat.html" class="nav-link text-center" aria-label="Daftar Isi">
+            <i class="bi bi-chat" aria-hidden="true"></i>
+            <span>Chat</span>
+          </a>
+
+          <a href="pinjam.html" class="nav-link text-center" aria-label="Daftar Isi">
+            <i class="bi bi-list-ul" aria-hidden="true"></i>
+            <span>Daftar Isi</span>
+          </a>
+
+          <a href="#bookmark" class="nav-link text-center" aria-label="Bookmark">
+            <i class="bi bi-bookmark" aria-hidden="true"></i>
+            <span>Bookmark</span>
+          </a>
+
+          <a href="history.html" class="nav-link text-center" aria-label="History">
+            <i class="bi bi-clock-history" aria-hidden="true"></i>
+            <span>History</span>
+          </a>
+
+          <a href="pinjam.html" class="nav-link text-center" aria-label="Profil">
+            <i class="bi bi-person-circle" aria-hidden="true"></i>
+            <span>Profil</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+<footer style="background-color:#212529; color:white; padding-top:50px; padding-bottom:30px; margin-top:50px;">
+  <div class="container">
+    <div class="row">
+      <!-- Kolom 1: Tentang -->
+      <div class="col-md-4 mb-3">
+        <h5 style="font-weight:600;">📖 Perpustakaan Online</h5>
+        <p style="font-size:14px; color:#ccc;">
+          Platform literasi digital untuk semua. Temukan, baca, dan pelajari ribuan koleksi buku secara online dengan mudah dan cepat.
+        </p>
+      </div>
+
+      <!-- Kolom 2: Navigasi -->
+      <div class="col-md-4 mb-3">
+        <h6 style="font-weight:600;">Navigasi</h6>
+        <ul style="list-style:none; padding-left:0;">
+          <li><a href="#" style="color:#ccc; text-decoration:none;">Beranda</a></li>
+          <li><a href="#" style="color:#ccc; text-decoration:none;">Katalog Buku</a></li>
+          <li><a href="#" style="color:#ccc; text-decoration:none;">Tentang Kami</a></li>
+          <li><a href="#" style="color:#ccc; text-decoration:none;">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Kontak -->
+      <div class="col-md-4 mb-3">
+        <h6 style="font-weight:600;">Kontak Kami</h6>
+        <p style="font-size:14px; margin-bottom:5px;"><i class="bi bi-geo-alt-fill"></i> Jl. Merdeka No. 123, Jakarta</p>
+        <p style="font-size:14px; margin-bottom:5px;"><i class="bi bi-envelope-fill"></i> info@perpustakaan.com</p>
+        <p style="font-size:14px;"><i class="bi bi-telephone-fill"></i> (021) 1234-5678</p>
+
+        <!-- Sosial Media -->
+        <div style="margin-top:15px;">
+          <a href="#" style="color:white; margin-right:15px; text-decoration:none;"><i class="bi bi-facebook"></i></a>
+          <a href="#" style="color:white; margin-right:15px; text-decoration:none;"><i class="bi bi-instagram"></i></a>
+          <a href="#" style="color:white; text-decoration:none;"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr style="border-color:#666;">
+
+    <div style="text-align:center; font-size:13px; color:#bbb;">
+      &copy; 2025 Perpustakaan Online. Semua hak dilindungi.
+    </div>
+  </div>
+</footer>
+
+<link rel="img/shuriken.png" type="img/shuriken.png" href="img/shuriken.png">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
